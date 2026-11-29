@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://exhibits-grades-manuals-register.trycloudflare.com/vnc.html
+URL       : https://yield-ever-replace-creating.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 04:18:04
+Created   : 2026-11-29 13:55:22
 =======================================================
