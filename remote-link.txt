@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://yield-ever-replace-creating.trycloudflare.com/vnc.html
+URL       : https://magnetic-phoenix-gmc-legs.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 13:55:22
+Created   : 2026-11-29 21:59:51
 =======================================================
