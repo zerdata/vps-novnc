@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://operated-tent-spice-members.trycloudflare.com/vnc.html
+URL       : https://representative-publicity-south-territory.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 16:21:59
+Created   : 2026-12-01 09:09:48
 =======================================================
